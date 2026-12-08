@@ -81,3 +81,30 @@ extension/src/gen/*
 # CMake out-of-source build directory
 out/
 CMakeUserPresets.json
+
+# VicFork: Victoria 2 game files must never be committed. Point the game at your own install instead.
+# Root-level Vic2 data folders, if a copy or link ends up in the checkout:
+/common/
+/map/
+/history/
+/gfx/
+/interface/
+/localisation/
+/events/
+/decisions/
+/units/
+/inventions/
+/technologies/
+/poptypes/
+/battleplans/
+/sound/
+/music/
+/news/
+/launcher/
+/tutorial/
+/mod/
+**/Victoria 2/
+**/victoria2/
+*.tga
+*.dds
+*.bmp
